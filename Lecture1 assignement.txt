@@ -1,0 +1,14 @@
+# WAP to input 2 numbers and add
+a= int(input("Enter your first number:" ))
+b= int(input("Enter your seconf number:" ))
+sum= a+b
+print("Sum of the entered number is :", sum)
+
+
+# WAP side of a swaure and print its area
+
+side= int(input("Enter side of the sqaure:" ))
+area *= side
+print ("Area os sqaure is: ", area)
+
+# WAP to input 2 floating point numbers & print their avg
